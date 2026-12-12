@@ -1,4 +1,4 @@
-# QField Geological Compass Plugin
+<img width="174" height="174" alt="https___github com_swaxi_compass_archive_refs_heads_main" src="https://github.com/user-attachments/assets/90e9fb99-9436-4a0d-8eb2-cadfcb6524cb" /># QField Geological Compass Plugin
 
 A QField plugin for capturing geological orientations (azimuth, plunge, pitch, dip, dip direction, strike) using your device's sensors during fieldwork.
 
@@ -32,8 +32,12 @@ All values are saved as **integers** (whole numbers).
 ## Installation
 
 ### 1. Download the Plugin
+
+QR Code
+https://github.com/swaxi/compass/archive/refs/heads/main.zip
+
 Install via QR code directly within the QFIELD app in the PLugin Manager area of Settings
-![QR Code](QR.png)    
+<img width="543" height="543" alt="https___github com_swaxi_compass_archive_refs_heads_main" src="https://github.com/user-attachments/assets/b1767585-0193-45b7-a7d0-f25c98334e3b" />
 
 
 ### 2. Configure Declination and Hemisphere
